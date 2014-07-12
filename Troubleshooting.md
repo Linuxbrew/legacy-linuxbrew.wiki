@@ -1,3 +1,19 @@
+Troubleshooting Linuxbrew
+=========================
+
+If you can reproduce your issue by compiling the software package outside of Homebrew/Linuxbrew, please report your issue to that project's maintainers.
+
+Linuxbrew is a fork of Homebrew. If you believe your issue is specific to Linux, please [report your issue to Linuxbrew][linuxbrew-issues]. If you believe your issue is specific to Homebrew but not specific to Linux, please [report your issue to Homebrew][homebrew-issues].
+
+Please [install the dependencies of Linuxbrew][deps] using your distribution's native package manager.
+
+[linuxbrew-issues]: https://github.com/homebrew/linuxbrew/issues
+[homebrew-issues]: https://github.com/homebrew/homebrew/issues
+[deps]: https://github.com/Homebrew/linuxbrew#dependencies
+
+Troubleshooting Homebrew
+=========================
+
 <big><big>
 PLEASE,<br>
 PLEASE,<br>
