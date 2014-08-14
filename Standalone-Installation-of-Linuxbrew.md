@@ -79,6 +79,6 @@ Install core libraries
 
 ```sh
 brew tap homebrew/dupes
-brew install expat openssl zlib
-brew link --force openssl zlib
+brew install expat gettext openssl zlib
+brew link --force gettext openssl zlib
 ```
