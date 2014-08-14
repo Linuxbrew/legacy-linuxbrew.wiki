@@ -33,7 +33,7 @@ Install Linuxbrew
 ```sh
 prefix=~/.linuxbrew
 PATH="$prefix/bin:$PATH"
-git clone git clone -b bottle https://github.com/Homebrew/linuxbrew.git $prefix
+git clone -b bottle https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
 Install the compiler tool chain
