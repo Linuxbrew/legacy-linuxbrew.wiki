@@ -36,6 +36,16 @@ PATH="$prefix/bin:$PATH"
 git clone https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
+Use a non-standard compiler
+================================================================================
+
+```sh
+ln -s /usr/bin/gcc44 ~/.linuxbrew/bin/gcc-4.4
+ln -s /usr/bin/g++44 ~/.linuxbrew/bin/g++-4.4
+ln -s /usr/bin/gfortran44 ~/.linuxbrew/bin/gfortran-4.4
+export HOMEBREW_CC=gcc-4.4 FC=gfortran-4.4
+```
+
 Install the compiler tool chain
 ================================================================================
 
@@ -78,4 +88,5 @@ Install core libraries
 ```sh
 brew tap homebrew/dupes
 brew install zlib curl expat gettext libpng libxml2 ncurses openssl readline
+brew link --force gettext readline
 ```
