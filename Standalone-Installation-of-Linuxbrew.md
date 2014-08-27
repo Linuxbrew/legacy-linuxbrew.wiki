@@ -36,14 +36,17 @@ PATH="$prefix/bin:$PATH"
 git clone https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
-Use a non-standard compiler
+Use a compiler other than `gcc` and `g++`
 ================================================================================
 
+Skip this section if you want to use the compilers `gcc` and `g++` found in your `PATH`.
+If you wish to use a different compiler, adapt the following instructions to your system.
+
 ```sh
-ln -s /usr/bin/gcc44 ~/.linuxbrew/bin/gcc-4.4
-ln -s /usr/bin/g++44 ~/.linuxbrew/bin/g++-4.4
-ln -s /usr/bin/gfortran44 ~/.linuxbrew/bin/gfortran-4.4
-export HOMEBREW_CC=gcc-4.4 FC=gfortran-4.4
+ln -s /usr/bin/gcc44 $prefix/bin/gcc-4.4
+ln -s /usr/bin/g++44 $prefix/bin/g++-4.4
+ln -s /usr/bin/gfortran44 $prefix/bin/gfortran-4.4
+export HOMEBREW_CC=gcc-4.4
 ```
 
 Install the compiler tool chain
