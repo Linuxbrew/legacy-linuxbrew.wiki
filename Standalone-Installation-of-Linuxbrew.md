@@ -97,3 +97,15 @@ brew install bzip2 coreutils gawk make
 PATH="$prefix/bin:$prefix/opt/coreutils/libexec/gnubin"
 brew install hello && brew test -v hello; brew remove hello
 ```
+
+Hacks and workarounds
+================================================================================
+
+libselinux
+--------------------------------------------------
+
+### Error
+`error while loading shared libraries: libselinux.so.1: cannot open shared object file: No such file or directory`
+
+### Workaround
+`ln -s /lib64/libselinux.so.1 /lib64/libsepol.so.1 $prefix/lib`
