@@ -77,5 +77,5 @@ Install core libraries
 
 ```sh
 brew tap homebrew/dupes
-brew install curl expat gettext libpng libxml2 ncurses openssl readline zlib
+brew install zlib curl expat gettext libpng libxml2 ncurses openssl readline
 ```
