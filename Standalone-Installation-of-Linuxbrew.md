@@ -47,6 +47,7 @@ ln -s /usr/bin/gcc44 $prefix/bin/gcc-4.4
 ln -s /usr/bin/g++44 $prefix/bin/g++-4.4
 ln -s /usr/bin/gfortran44 $prefix/bin/gfortran-4.4
 export HOMEBREW_CC=gcc-4.4
+brew install hello && brew test -v hello; brew remove hello
 ```
 
 Install the compiler tool chain
@@ -57,6 +58,7 @@ Install binutils
 
 ```sh
 brew install --default-names binutils
+brew install hello && brew test -v hello; brew remove hello
 ```
 
 Install gcc
@@ -65,6 +67,7 @@ Install gcc
 ```sh
 brew install gcc --without-multilib -v
 export HOMEBREW_CC=gcc-4.9
+brew install hello && brew test -v hello; brew remove hello
 ```
 
 Install glibc
@@ -75,14 +78,7 @@ brew install glibc --with-linux-headers --with-binutils
 chmod +x `brew --prefix glibc`/lib/{ld-linux-x86-64.so.2,libc.so.6}
 brew unlink glibc
 brew test glibc
-```
-
-Test GCC
---------------------------------------------------
-
-```sh
-brew install hello
-brew test -v hello
+brew install hello && brew test -v hello; brew remove hello
 ```
 
 Install core libraries
