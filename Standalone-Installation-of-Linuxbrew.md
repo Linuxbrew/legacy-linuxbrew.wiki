@@ -109,3 +109,12 @@ libselinux
 
 ### Workaround
 `ln -s /lib64/libselinux.so.1 /lib64/libsepol.so.1 $prefix/lib`
+
+pcre
+--------------------------------------------------
+
+### Error
+Building fails during `make test`
+
+### Workaround
+`brew install --without-check pcre`
