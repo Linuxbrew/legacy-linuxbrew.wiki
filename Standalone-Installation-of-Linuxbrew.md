@@ -43,19 +43,14 @@ Install binutils
 --------------------------------------------------
 
 ```sh
-brew install patchelf
 brew install --default-names binutils
 ```
-
 
 Install gcc
 --------------------------------------------------
 
 ```sh
-LD_LIBRARY_PATH=$prefix/lib brew install gcc --without-multilib
-for i in cc1 cc1obj cc1objplus cc1plus collect2 f951 lto-wrapper lto1; do
-	patchelf --set-rpath $prefix/lib $prefix/opt/gcc/libexec/gcc/x86_64-unknown-linux-gnu/4.9.1/$i
-done
+brew install gcc --without-multilib -v
 export HOMEBREW_CC=gcc-4.9
 ```
 
