@@ -76,7 +76,6 @@ Install glibc
 ```sh
 brew install glibc --with-linux-headers --with-binutils
 chmod +x `brew --prefix glibc`/lib/{ld-linux-x86-64.so.2,libc.so.6}
-brew unlink glibc
 brew test glibc
 brew install hello && brew test -v hello; brew remove hello
 ```
