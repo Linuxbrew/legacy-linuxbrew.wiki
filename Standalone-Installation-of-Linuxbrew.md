@@ -36,7 +36,7 @@ PATH="$prefix/bin:$PATH"
 git clone https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
-Use a compiler other than `gcc` and `g++`
+Use a compiler other than gcc
 ================================================================================
 
 Skip this section if you want to use the compilers `gcc` and `g++` found in your `PATH`.
