@@ -89,3 +89,12 @@ brew tap homebrew/dupes
 brew install zlib curl expat gettext libpng libxml2 ncurses openssl readline
 brew link --force gettext readline
 ```
+Install core utilities
+================================================================================
+
+```sh
+brew install --default-names findutils gnu-sed gnu-which grep
+brew install bzip2 coreutils gawk make
+PATH="$prefix/bin:$prefix/opt/coreutils/libexec/gnubin"
+brew install hello && brew test -v hello; brew remove hello
+```
