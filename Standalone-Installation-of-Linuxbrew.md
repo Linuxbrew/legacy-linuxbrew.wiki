@@ -43,7 +43,8 @@ Install binutils
 --------------------------------------------------
 
 ```sh
-brew install patchelf binutils
+brew install patchelf
+brew install --default-names binutils
 ```
 
 
