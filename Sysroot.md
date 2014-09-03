@@ -33,7 +33,7 @@ Install Linuxbrew
 ```sh
 prefix=~/.linuxbrew
 PATH="$prefix/bin:$PATH"
-git clone https://github.com/Homebrew/linuxbrew.git $prefix
+git clone -b sysroot https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
 Use a compiler other than gcc
