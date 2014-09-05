@@ -53,6 +53,26 @@ brew install hello && brew test -v hello; brew remove hello
 Install the compiler tool chain
 ================================================================================
 
+Install glibc
+--------------------------------------------------
+
+```sh
+brew install glibc --with-linux-headers --with-binutils
+brew remove binutils xz
+brew unlink glibc
+chmod +x `brew --prefix glibc`/lib/{ld-linux-x86-64.so.2,libc.so.6}
+brew test glibc
+brew install hello && brew test -v hello; brew remove hello
+```
+
+Install zlib
+--------------------------------------------------
+
+```sh
+brew tap homebrew/dupes
+brew install zlib
+```
+
 Install binutils
 --------------------------------------------------
 
@@ -65,18 +85,12 @@ Install gcc
 --------------------------------------------------
 
 ```sh
+brew link glibc
+ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 $prefix/lib/
 brew install gcc --without-multilib -v
+rm -f $prefix/lib/{libstdc++.so.6,libgcc_s.so.1}
+brew link gcc
 export HOMEBREW_CC=gcc-4.9
-brew install hello && brew test -v hello; brew remove hello
-```
-
-Install glibc
---------------------------------------------------
-
-```sh
-brew install glibc --with-linux-headers --with-binutils
-chmod +x `brew --prefix glibc`/lib/{ld-linux-x86-64.so.2,libc.so.6}
-brew test glibc
 brew install hello && brew test -v hello; brew remove hello
 ```
 
