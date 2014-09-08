@@ -93,7 +93,7 @@ Install core utilities
 
 ```sh
 brew install --default-names findutils gnu-sed gnu-which grep
-brew install bzip2 coreutils gawk make
+brew install bison bzip2 coreutils flex gawk make
 PATH="$prefix/bin:$prefix/opt/coreutils/libexec/gnubin"
 brew install hello && brew test -v hello; brew remove hello
 ```
