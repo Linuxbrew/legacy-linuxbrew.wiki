@@ -97,15 +97,3 @@ brew install bison bzip2 coreutils flex gawk make
 PATH="$prefix/bin:$prefix/opt/coreutils/libexec/gnubin"
 brew install hello && brew test -v hello; brew remove hello
 ```
-
-Hacks and workarounds
-================================================================================
-
-pcre
---------------------------------------------------
-
-### Error
-Building fails during `make test`
-
-### Workaround
-`brew install --without-check pcre`
