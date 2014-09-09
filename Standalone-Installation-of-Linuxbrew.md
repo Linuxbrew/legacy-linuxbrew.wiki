@@ -62,6 +62,7 @@ brew remove binutils xz
 brew unlink glibc
 brew test glibc
 brew install hello && brew test -v hello; brew remove hello
+ln -s lib $prefix/lib64
 ```
 
 Install zlib
