@@ -86,7 +86,7 @@ Install gcc
 ```sh
 brew link glibc
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 $prefix/lib/
-brew install gcc --without-multilib -v
+brew install gcc --with-glibc --without-multilib -v
 rm -f $prefix/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
 export HOMEBREW_CC=gcc-4.9
@@ -105,8 +105,8 @@ Install core utilities
 ================================================================================
 
 ```sh
-brew install --default-names findutils gnu-sed gnu-which grep
-brew install bison bzip2 coreutils flex gawk make
-PATH="$prefix/bin:$prefix/opt/coreutils/libexec/gnubin"
+brew install --default-names coreutils findutils gnu-sed gnu-which grep
+brew install bison bzip2 flex gawk make
+PATH=$prefix/bin
 brew install hello && brew test -v hello; brew remove hello
 ```
