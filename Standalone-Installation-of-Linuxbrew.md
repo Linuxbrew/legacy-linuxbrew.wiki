@@ -60,7 +60,6 @@ Install glibc
 brew install glibc --with-linux-headers --with-binutils
 brew remove binutils xz
 brew unlink glibc
-chmod +x `brew --prefix glibc`/lib/{ld-linux-x86-64.so.2,libc.so.6}
 brew test glibc
 brew install hello && brew test -v hello; brew remove hello
 ```
