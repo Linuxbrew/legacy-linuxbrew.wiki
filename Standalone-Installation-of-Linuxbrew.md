@@ -93,18 +93,11 @@ export HOMEBREW_CC=gcc-4.9
 brew install hello && brew test -v hello; brew remove hello
 ```
 
-Install core libraries
+Install core libraries and utilities
 ================================================================================
 
 ```sh
-brew tap homebrew/dupes
 brew install zlib curl expat libpng libxml2 ncurses openssl readline
-```
-
-Install core utilities
-================================================================================
-
-```sh
 brew install --default-names coreutils findutils gnu-sed gnu-which grep
 brew install bison bzip2 flex gawk make
 PATH=$prefix/bin
