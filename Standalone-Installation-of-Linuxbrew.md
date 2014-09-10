@@ -98,7 +98,7 @@ Install core libraries and utilities
 ================================================================================
 
 ```sh
-brew install bzip2 expat gawk libpng libxml2 make ncurses readline
+brew install bzip2 curl expat gawk libpng libxml2 make ncurses openssl readline
 brew install --default-names coreutils findutils gnu-sed gnu-which grep
 PATH=$prefix/bin
 brew install hello && brew test -v hello; brew remove hello
