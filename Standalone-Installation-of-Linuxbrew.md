@@ -32,7 +32,7 @@ Install Linuxbrew
 
 ```sh
 prefix=~/.linuxbrew
-PATH="$prefix/bin:$PATH"
+PATH="$prefix/bin:$prefix/sbin:$PATH"
 git clone https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
@@ -100,7 +100,7 @@ Install core libraries and utilities
 ```sh
 brew install bzip2 curl expat gawk libpng libxml2 make ncurses openssl readline
 brew install --default-names coreutils findutils gnu-sed gnu-which grep
-PATH=$prefix/bin
+PATH=$prefix/bin:$prefix/sbin
 brew install hello && brew test -v hello; brew remove hello
 ```
 
