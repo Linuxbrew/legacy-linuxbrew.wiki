@@ -116,4 +116,7 @@ ln -s g++ c++
 
 cd $prefix/include
 ln -s ncursesw/curses.h .
+
+cd $prefix/lib
+ln -s libncursesw.so.5 libtermcap.so.2
 ```
