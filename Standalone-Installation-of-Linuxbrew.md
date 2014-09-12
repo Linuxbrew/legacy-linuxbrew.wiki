@@ -87,7 +87,7 @@ Install gcc
 ```sh
 brew link glibc
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 $prefix/lib/
-brew install gcc --with-glibc --without-multilib -v
+brew install gcc --with-glibc -v
 rm -f $prefix/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
 export HOMEBREW_CC=gcc-4.9
