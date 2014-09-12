@@ -33,6 +33,17 @@ Install Linuxbrew
 ```sh
 prefix=~/.linuxbrew
 PATH="$prefix/bin:$prefix/sbin:$PATH"
+```
+
+Download Linuxbrew.
+
+```sh
+ruby -e "$(wget -O- https://raw.github.com/Homebrew/linuxbrew/go/install)"
+```
+
+Or use git if you prefer.
+
+```sh
 git clone https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
