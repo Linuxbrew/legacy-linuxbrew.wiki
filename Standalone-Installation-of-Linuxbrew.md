@@ -3,6 +3,36 @@ Standalone Installation of Linuxbrew
 
 These instructions install Linuxbrew so that it is standalone and does not use compilers and libraries from the host operating system.
 
+Install Linuxbrew (tl;dr)
+================================================================================
+
+Paste at a Terminal prompt:
+
+```sh
+ruby -e "$(wget -O- https://raw.github.com/Homebrew/linuxbrew/go/install)"
+mkdir ~/.linuxbrew/lib
+ln -s lib ~/.linuxbrew/lib64
+ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
+PATH=~/.linuxbrew/bin:/usr/bin:/bin
+brew install glibc
+brew unlink glibc
+brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
+brew reinstall binutils
+brew link glibc
+brew install gcc --with-glibc -v
+rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
+brew link gcc
+export HOMEBREW_CC=gcc-4.9
+
+brew install curl expat git
+brew tap homebrew/dupes
+brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
+PATH=~/.linuxbrew/bin:~/.linuxbrew/sbin
+brew install hello && brew test -v hello; brew remove hello
+```
+
+If something goes wrong, see below for detailed instructions that will help with troubleshooting.
+
 Dependencies
 ================================================================================
 
