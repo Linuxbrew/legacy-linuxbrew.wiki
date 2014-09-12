@@ -58,7 +58,7 @@ Install glibc
 
 ```sh
 brew install glibc
-brew remove binutils xz
+brew remove binutils
 brew unlink glibc
 brew test glibc
 brew install hello && brew test -v hello; brew remove hello
