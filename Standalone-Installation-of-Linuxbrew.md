@@ -118,5 +118,6 @@ cd $prefix/include
 ln -s ncursesw/curses.h .
 
 cd $prefix/lib
-ln -s libncursesw.so.5 libtermcap.so.2
+ln -s libncursesw.so libncurses.so
+ln -s libncursesw.so libcurses.so
 ```
