@@ -118,12 +118,6 @@ Create symlinks
 ================================================================================
 
 ```sh
-cd $prefix/bin
-ln -s gcc-4.9 gcc
-ln -s g++-4.9 g++
-ln -s gcc cc
-ln -s g++ c++
-
 cd $prefix/include
 ln -s ncursesw/curses.h .
 
