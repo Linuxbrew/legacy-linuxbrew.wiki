@@ -3,12 +3,11 @@ Standalone Installation of Linuxbrew
 
 These instructions install Linuxbrew so that it is standalone and does not use compilers and libraries from the host operating system.
 
-Check for dependencies
+Dependencies
 ================================================================================
 
-```sh
-which gcc g++ git ruby
-```
+* **Ruby** 1.8.6 or newer
++ **GCC** 4.2 or newer
 
 Sanitize the environment
 ================================================================================
@@ -80,8 +79,7 @@ Install zlib
 --------------------------------------------------
 
 ```sh
-brew tap homebrew/dupes
-brew install zlib
+brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
 ```
 
 Install binutils
@@ -109,7 +107,9 @@ Install core libraries and utilities
 ================================================================================
 
 ```sh
-brew install bzip2 coreutils curl expat findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses openssl readline
+brew install curl expat git
+brew tap homebrew/dupes
+brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
 PATH=$prefix/bin:$prefix/sbin
 brew install hello && brew test -v hello; brew remove hello
 ```
