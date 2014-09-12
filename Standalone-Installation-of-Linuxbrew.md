@@ -57,7 +57,7 @@ Install glibc
 --------------------------------------------------
 
 ```sh
-brew install glibc --with-linux-headers --with-binutils
+brew install glibc
 brew remove binutils xz
 brew unlink glibc
 brew test glibc
