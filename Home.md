@@ -1,52 +1,6 @@
-Homebrew installs the stuff you need that Apple didn’t.
+Linuxbrew
+=========
 
--   [[Install Homebrew|Installation]]
--   [[FAQ]]
--   [[Tips n' Tricks]]
--   [[Gems, Eggs and Perl Modules]] and [[Homebrew and Python]]
+Linuxbrew is a fork of Homebrew for Linux. It is a package manager that does not require root access.
 
-Please note: Homebrew is not 1.0 yet. Generally it works well, but when
-it doesn’t we’d hope you report the bug. If it’s still broken at 1.0 you
-have our permission to throw a strop and make a big fuss.
-
-## Troubleshooting
-First, please run `brew update` and `brew doctor`.
-
-Second, please read the [[Troubleshooting Checklist|https://github.com/Homebrew/homebrew/wiki/troubleshooting]].
-
-**If you don’t read these it will take us far longer to help you with
-your problem.**
-
-However! Fixing build issues is easier than you think: try
-`brew edit $FORMULA` and see how you fare.
-
-## Contributing
-In short:
-
-1.  [Fork Homebrew](https://github.com/Homebrew/homebrew/fork).
-2.  `brew create http://example.com/foo-0.1.tar.gz`
-3.  `git checkout -b foo`
-4.  `git commit Library/Formula/foo.rb && git push`
-5.  [Pull Request](https://github.com/Homebrew/homebrew/pulls).
-
-In long:
-
--   [[Formula Cookbook]]
--   [[Acceptable Formulae]]
--   [Ruby Style Guide](https://github.com/styleguide/ruby)
-
-### Community Forums
--   [@MacHomebrew](https://twitter.com/MacHomebrew)
--   [homebrew@librelist.com](mailto:homebrew@librelist.com)
-    ([archive](http://librelist.com/browser/homebrew))
--   [freenode.net\#machomebrew](irc://irc.freenode.net/#machomebrew)
-
-## News
--   [[Homebrew 0.9.3]] Superenv is here to save the day.
--   [[Homebrew 0.9]] `brew-tap` lands.
--   [[Homebrew 0.8]] has been released, including the “refactor” branch
-    and some improved support for Fortran-based software.
-
-## Supporters
-[A list of the awesome people who gave £5 or more to our
-Kickstarter](https://github.com/Homebrew/homebrew/blob/master/SUPPORTERS.md).
+For installation instructions and other information, go to the [Linuxbrew homepage](http://brew.sh/linuxbrew/).
