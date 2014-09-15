@@ -139,7 +139,7 @@ Install core libraries and utilities
 ```sh
 brew install curl expat git
 brew tap homebrew/dupes
-brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
+brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline ruby
 PATH=$prefix/bin:$prefix/sbin
 brew install hello && brew test -v hello; brew remove hello
 ```
