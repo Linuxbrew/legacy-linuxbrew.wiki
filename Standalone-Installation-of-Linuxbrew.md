@@ -1,7 +1,7 @@
 Standalone Installation of Linuxbrew
 ================================================================================
 
-These instructions install Linuxbrew so that it is standalone and does not use compilers and libraries from the host operating system.
+Install Linuxbrew with a new GCC compiler, binutils and glibc tool chain so that it does not use the compiler or libraries of the host system.
 
 Install Linuxbrew (tl;dr)
 ================================================================================
