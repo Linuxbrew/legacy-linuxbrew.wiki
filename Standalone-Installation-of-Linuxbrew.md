@@ -26,7 +26,7 @@ export HOMEBREW_CC=gcc-4.9
 
 brew install curl expat git
 brew tap homebrew/dupes
-brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
+brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline ruby
 PATH=~/.linuxbrew/bin:~/.linuxbrew/sbin
 brew install hello && brew test -v hello; brew remove hello
 ```
