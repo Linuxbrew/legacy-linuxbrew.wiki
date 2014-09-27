@@ -41,8 +41,9 @@ If something goes wrong, see below for detailed instructions that will help with
 Dependencies
 ================================================================================
 
-* **Ruby** 1.8.6 or newer
-+ **GCC** 4.2 or newer
++ **Ruby** 1.8.6 or later
++ **GCC** 4.2 or later
++ **Linux** 2.6.16 or later
 
 Sanitize the environment
 ================================================================================
