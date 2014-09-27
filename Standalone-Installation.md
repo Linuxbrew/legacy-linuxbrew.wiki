@@ -30,10 +30,9 @@ brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml
 ln -s ncursesw/curses.h ~/.linuxbrew/include/
 ln -s libncursesw.so ~/.linuxbrew/lib/libncurses.so
 ln -s libncursesw.so ~/.linuxbrew/lib/libcurses.so
+brew install ruby
 PATH=~/.linuxbrew/bin:~/.linuxbrew/sbin
 brew install hello && brew test -v hello; brew remove hello
-
-brew install ruby
 ```
 
 If something goes wrong, see below for detailed instructions that will help with troubleshooting.
