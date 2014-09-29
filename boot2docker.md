@@ -18,11 +18,11 @@ sudo ln -s /usr/local/bin/tput /usr/bin/tput
 Now install [Linuxbrew][installation].
 
 ```sh
-ruby -e "$(wget -O- --no-check-certificate https://raw.git
-hub.com/Homebrew/linuxbrew/go/install)"
+ruby -e "$(wget -O- --no-check-certificate https://raw.github.com/Homebrew/linuxbrew/go/install)"
 ln -s /usr/local/bin/gcc ~/.linuxbrew/bin/gcc-4.7
 ln -s /usr/local/bin/g++ ~/.linuxbrew/bin/g++-4.7
 export HOMEBREW_CC=gcc-4.7
+brew doctor
 brew install hello && brew test -v hello; brew remove hello
 ```
 
