@@ -10,7 +10,7 @@ boot2docker init
 boot2docker up
 boot2docker ssh
 tce-load -iw bash compiletc curl ncurses-utils ruby-2.1 wget
-sudo ln -sf /usr/local/bin/bash /bin/sh 
+sudo ln -sf /usr/local/bin/bash /bin/sh
 sudo ln -s /usr/local/bin/curl /usr/bin/curl
 sudo ln -s /usr/local/bin/tput /usr/bin/tput
 ```
