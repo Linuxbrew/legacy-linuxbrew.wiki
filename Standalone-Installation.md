@@ -9,11 +9,13 @@ Install Linuxbrew (tl;dr)
 Paste at a Terminal prompt:
 
 ```sh
+PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
 ruby -e "$(wget -O- https://raw.github.com/Homebrew/linuxbrew/go/install)"
+brew doctor
+
 mkdir ~/.linuxbrew/lib
 ln -s lib ~/.linuxbrew/lib64
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
-PATH=~/.linuxbrew/bin:/usr/bin:/bin
 brew install glibc
 brew unlink glibc
 brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
