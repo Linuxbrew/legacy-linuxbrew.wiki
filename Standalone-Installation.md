@@ -83,13 +83,23 @@ Or use git if you prefer.
 git clone https://github.com/Homebrew/linuxbrew.git $prefix
 ```
 
-Use a compiler other than gcc
+Create symlinks for gcc
 ================================================================================
 
-Skip this section if you want to use the compilers `gcc` and `g++` found in your `PATH`.
-If you wish to use a different compiler, adapt the following instructions to your system.
+Skip this section on Ubuntu, Debian, or if your preferred compiler already has GCC executables named `gcc-X.X` found in your path, such as `gcc-4.8`.
 
 ```sh
+ln -s `which gcc` $prefix/bin/gcc-`gcc -dumpversion |cut -d. -f1,2`
+ln -s `which g++` $prefix/bin/g++-`g++ -dumpversion |cut -d. -f1,2`
+ln -s `which gfortran` $prefix/bin/gfortran-`gfortran -dumpversion |cut -d. -f1,2`
+brew install hello && brew test -v hello; brew remove hello
+```
+
+To use GCC 4.4 on CentOS 5
+--------------------------------------------------
+
+```sh
+sudo yum install gcc44 gcc44-c++
 ln -s /usr/bin/gcc44 $prefix/bin/gcc-4.4
 ln -s /usr/bin/g++44 $prefix/bin/g++-4.4
 ln -s /usr/bin/gfortran44 $prefix/bin/gfortran-4.4
