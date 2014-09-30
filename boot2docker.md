@@ -18,11 +18,12 @@ sudo ln -s /usr/local/bin/tput /usr/bin/tput
 Now install [Linuxbrew][installation].
 
 ```sh
+PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
+TERM=xterm-color
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
+brew doctor
 ln -s /usr/local/bin/gcc ~/.linuxbrew/bin/gcc-4.7
 ln -s /usr/local/bin/g++ ~/.linuxbrew/bin/g++-4.7
-export HOMEBREW_CC=gcc-4.7
-brew doctor
 brew install hello && brew test -v hello; brew remove hello
 ```
 
