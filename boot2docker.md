@@ -9,7 +9,7 @@ brew cask install virtualbox
 boot2docker init
 boot2docker up
 boot2docker ssh
-tce-load -iw bash compiletc curl ncurses-utils ruby-2.1 wget
+tce-load -iw bash compiletc curl ncurses-utils ruby-2.1
 sudo ln -sf /usr/local/bin/bash /bin/sh
 sudo ln -s /usr/local/bin/curl /usr/bin/curl
 sudo ln -s /usr/local/bin/tput /usr/bin/tput
@@ -18,7 +18,7 @@ sudo ln -s /usr/local/bin/tput /usr/bin/tput
 Now install [Linuxbrew][installation].
 
 ```sh
-ruby -e "$(wget -O- --no-check-certificate https://raw.github.com/Homebrew/linuxbrew/go/install)"
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 ln -s /usr/local/bin/gcc ~/.linuxbrew/bin/gcc-4.7
 ln -s /usr/local/bin/g++ ~/.linuxbrew/bin/g++-4.7
 export HOMEBREW_CC=gcc-4.7
