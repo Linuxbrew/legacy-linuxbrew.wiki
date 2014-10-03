@@ -10,7 +10,7 @@ Paste at a Terminal prompt:
 
 ```sh
 PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
-ruby -e "$(wget -O- https://raw.github.com/Homebrew/linuxbrew/go/install)"
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 brew doctor
 
 mkdir ~/.linuxbrew/lib
@@ -74,7 +74,7 @@ PATH="$prefix/bin:$prefix/sbin:$PATH"
 Download Linuxbrew.
 
 ```sh
-ruby -e "$(wget -O- https://raw.github.com/Homebrew/linuxbrew/go/install)"
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 ```
 
 Or use git if you prefer.
