@@ -16,21 +16,17 @@ Install dependencies
 ================================================================================
 
 ```sh
-docker pull phusion/baseimage
-docker run phusion/baseimage sudo apt-get update
-docker run phusion/baseimage sudo apt-get install gcc ruby
-docker run -it phusion/baseimage /bin/sh
+docker run -it ubuntu sh -c 'apt-get update && apt-get install -y curl gcc make ruby && /bin/bash'
 ```
 
 Install [Linuxbrew][installation]
 ================================================================================
 
 ```sh
-PATH=~/.linuxbrew/bin:/usr/bin:/bin
-ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
-brew doctor
-ln -s /usr/bin/gcc ~/.linuxbrew/bin/gcc-4.9
-ln -s /usr/bin/g++ ~/.linuxbrew/bin/g++-4.9
+useradd -m linuxbrew
+sudo -u linuxbrew -i /bin/bash
+PATH=~/.linuxbrew/bin:/usr/sbin:/usr/bin:/sbin:/bin
+yes |ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 brew install hello && brew test -v hello; brew remove hello
 ```
 
