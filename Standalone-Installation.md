@@ -33,7 +33,7 @@ ln -s ncursesw/curses.h ~/.linuxbrew/include/
 ln -s libncursesw.so ~/.linuxbrew/lib/libncurses.so
 ln -s libncursesw.so ~/.linuxbrew/lib/libcurses.so
 brew install ruby
-PATH=~/.linuxbrew/bin:~/.linuxbrew/sbin
+PATH=$HOME/.linuxbrew/bin:$HOME/.linuxbrew/sbin
 brew install hello && brew test -v hello; brew remove hello
 ```
 
