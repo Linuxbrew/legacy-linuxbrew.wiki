@@ -87,9 +87,9 @@ Create symlinks for gcc
 Skip this section on Ubuntu, Debian, or if your preferred compiler already has GCC executables named `gcc-X.X` found in your path, such as `gcc-4.8`.
 
 ```sh
-ln -s `which gcc` $prefix/bin/gcc-`gcc -dumpversion |cut -d. -f1,2`
-ln -s `which g++` $prefix/bin/g++-`g++ -dumpversion |cut -d. -f1,2`
-ln -s `which gfortran` $prefix/bin/gfortran-`gfortran -dumpversion |cut -d. -f1,2`
+ln -s $(which gcc) $prefix/bin/gcc-$(gcc -dumpversion |cut -d. -f1,2)
+ln -s $(which g++) $prefix/bin/g++-$(g++ -dumpversion |cut -d. -f1,2)
+ln -s $(which gfortran) $prefix/bin/gfortran-$(gfortran -dumpversion |cut -d. -f1,2)
 brew install hello && brew test -v hello; brew remove hello
 ```
 
