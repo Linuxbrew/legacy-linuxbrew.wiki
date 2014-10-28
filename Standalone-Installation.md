@@ -22,6 +22,7 @@ brew unlink glibc
 brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
 brew reinstall binutils
 brew link glibc
+brew install patchelf
 brew install gcc --with-glibc -v
 rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
@@ -141,6 +142,7 @@ Install gcc
 
 ```sh
 brew link glibc
+brew install patchelf
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 $prefix/lib/
 brew install gcc --with-glibc -v
 rm -f $prefix/lib/{libstdc++.so.6,libgcc_s.so.1}
