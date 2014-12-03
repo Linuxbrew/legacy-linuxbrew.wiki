@@ -34,7 +34,7 @@ brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h ~/.linuxbrew/include/
 brew install ruby
 PATH=$HOME/.linuxbrew/bin:$HOME/.linuxbrew/sbin
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ```
 
 If something goes wrong, see below for detailed instructions that will help with troubleshooting.
@@ -92,7 +92,7 @@ Skip this section on Ubuntu, Debian, or if your preferred compiler already has G
 ln -s $(which gcc) $prefix/bin/gcc-$(gcc -dumpversion |cut -d. -f1,2)
 ln -s $(which g++) $prefix/bin/g++-$(g++ -dumpversion |cut -d. -f1,2)
 ln -s $(which gfortran) $prefix/bin/gfortran-$(gfortran -dumpversion |cut -d. -f1,2)
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ```
 
 To use GCC 4.4 on CentOS 5
@@ -104,7 +104,7 @@ ln -s /usr/bin/gcc44 $prefix/bin/gcc-4.4
 ln -s /usr/bin/g++44 $prefix/bin/g++-4.4
 ln -s /usr/bin/gfortran44 $prefix/bin/gfortran-4.4
 export HOMEBREW_CC=gcc-4.4
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ```
 
 Install the compiler tool chain
@@ -118,7 +118,7 @@ brew install glibc
 brew remove binutils
 brew unlink glibc
 brew test glibc
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ln -s lib $prefix/lib64
 ```
 
@@ -134,7 +134,7 @@ Install binutils
 
 ```sh
 brew install binutils
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ```
 
 Install gcc
@@ -148,7 +148,7 @@ brew install gcc --with-glibc -v
 rm -f $prefix/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
 export HOMEBREW_CC=gcc-4.9
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ```
 
 Install core libraries and utilities
@@ -159,7 +159,7 @@ brew install curl expat git
 brew tap homebrew/dupes
 brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline ruby
 PATH=$prefix/bin:$prefix/sbin
-brew install hello && brew test -v hello; brew remove hello
+brew install hello && brew test hello; brew remove hello
 ```
 
 Create symlinks
