@@ -29,7 +29,7 @@ When it's done, restart your Chromebook (it only takes 10 seconds!). I'm not sur
 
 Linuxbrew Setup
 ================
-Your back? Let's get Linuxbrew going right away.
+You're back? Let's get Linuxbrew going right away.
 
 ```bash
 export prefix=/usr/local/linuxbrew
