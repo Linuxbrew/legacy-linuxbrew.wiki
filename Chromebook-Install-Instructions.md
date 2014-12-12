@@ -94,8 +94,8 @@ patchelf --set-rpath /usr/local/lib /usr/local/bin/g++
 patchelf --set-rpath /usr/local/lib /usr/local/libexec/gcc/x86_64-unknown-linux-gnu/4.8.1/cc1
 patchelf --set-rpath /usr/local/lib /usr/local/libexec/gcc/x86_64-unknown-linux-gnu/4.8.1/cc1plus
 patchelf --set-rpath /usr/local/lib /usr/local/bin/ruby
-patchelf --set-rpath /usr/local/lib /usr/local/lib/ruby/2.1.0/x86_64-linux/digest/sha1.so # not sure about this line and the next
-patchelf --set-rpath /usr/local/lib /usr/local/lib/ruby/2.1.0/x86_64-linux/digest/sha2.so
+patchelf --set-rpath /usr/local/lib /usr/local/lib/ruby/2.0.0/x86_64-linux/digest/sha1.so
+patchelf --set-rpath /usr/local/lib /usr/local/lib/ruby/2.0.0/x86_64-linux/digest/sha2.so
 ```
 
 Now everything should be working without pesky `LD_LIBRARY_PATH`
