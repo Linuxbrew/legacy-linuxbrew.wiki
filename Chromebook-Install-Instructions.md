@@ -1,6 +1,6 @@
 Believe it or not, you _can_ install Homebrew/Linuxbrew on your shiny new Chromebook without [dual-booting](http://chromeos-cr48.blogspot.fr/) or [chrooting](https://github.com/dnschneid/crouton) another operating system like Ubuntu; nay, you can enjoy the goodness of CLI programs like `vim`, `zsh`, `ruby`, and all the other goodies Linuxbrew has to offer while still being able to flaunt your fancy Chrome OS GUI. So let's get started.
 
-** NOTE STILL IN PROGRESS EVERYTHING SHOULD WORK UNTIL GCC**
+**NOTE STILL IN PROGRESS EVERYTHING SHOULD WORK UNTIL GCC**
 
 > **Disclaimer**
 > This guide is still in progress and has only been tested on an Acer C720P, so results may vary with other Chromebooks, especially those with other architectures (sorry ARM).
