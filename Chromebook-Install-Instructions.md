@@ -118,7 +118,7 @@ brew install gawk glibc
 LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 brew postinstall glibc
 brew unlink glibc
 brew install zlib
-brew list | grep -v glibc | xargs brew reinstall
+brew list | grep -v glibc | xargs brew reinstall # takes a long time to reinstall everything
 brew link glibc
 brew install gcc --with-glibc -v
 ```
