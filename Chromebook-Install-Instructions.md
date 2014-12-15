@@ -121,7 +121,8 @@ brew install zlib
 brew list | grep -v "glibc\|zlib" | xargs brew reinstall # takes a long time to reinstall everything
 brew link glibc
 ln -s /usr/local/lib64/libstdc++.so.6 /usr/local/linuxbrew/lib/
-ln -s /usr/local/lib64/libgcc_s.so.1  /usr/local/linuxbrew/lib/
-ln -s libgcc.so.1 /usr/local/linuxbrew/lib/libgcc_s.so.1
+ln -s /usr/local/lib64/libgcc_s.so.1  /usr/local/linuxbrew/lib/libgcc_s.so
+ln -s libgcc_s.so /usr/local/linuxbrew/lib/libgcc.so
+# binutils iwth libdir
 brew install gcc --with-glibc -v
 ```
