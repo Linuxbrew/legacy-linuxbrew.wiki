@@ -133,3 +133,11 @@ brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h $prefix/include/
 brew install ruby
 ```
+
+Now we can remove the old Chromebrew stuff.
+
+```
+cd /usr/local/
+ls | grep -v "linuxbrew" | xargs rm -rf
+brew install hello && brew test hello && brew remove hello
+```
