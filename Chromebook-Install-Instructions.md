@@ -124,4 +124,6 @@ ln -s /usr/local/lib64/libstdc++.so.6 /usr/local/linuxbrew/lib/
 brew install gcc --with-glibc -v
 rm /usr/local/linuxbrew/lib/libstdc++.so.6
 export HOMEBREW_CC=gcc-4.9
+
+brew install tcl-tk --without-tk
 ```
