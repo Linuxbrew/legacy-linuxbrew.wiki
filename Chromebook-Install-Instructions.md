@@ -127,7 +127,5 @@ export HOMEBREW_CC=gcc-4.9
 
 brew install tcl-tk --without-tk
 brew install curl expat git
-brew install bzip2 
-brew install coreutils --default-names
-brew install findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
+brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline --default-names
 ```
