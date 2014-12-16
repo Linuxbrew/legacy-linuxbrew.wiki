@@ -126,4 +126,5 @@ rm /usr/local/linuxbrew/lib/libstdc++.so.6
 export HOMEBREW_CC=gcc-4.9
 
 brew install tcl-tk --without-tk
+brew install curl expat git
 ```
