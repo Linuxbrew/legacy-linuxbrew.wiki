@@ -124,8 +124,10 @@ ln -s /usr/local/lib64/libstdc++.so.6 /usr/local/linuxbrew/lib/
 brew install gcc --with-glibc -v
 rm /usr/local/linuxbrew/lib/libstdc++.so.6
 export HOMEBREW_CC=gcc-4.9
+brew install hello && brew test hello && brew remove hello
 
 brew install tcl-tk --without-tk
 brew install curl expat git
 brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline --default-names --with-default-names
+ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h $prefix/include/
 ```
