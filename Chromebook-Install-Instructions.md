@@ -130,4 +130,5 @@ brew install tcl-tk --without-tk
 brew install curl expat git
 brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline --default-names --with-default-names
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h $prefix/include/
+brew install ruby
 ```
