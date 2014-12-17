@@ -117,12 +117,18 @@ brew install mpfr
 brew install gawk glibc
 LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 brew postinstall glibc
 brew unlink glibc
+
+ln -s /lib64/libz.so.1 /usr/local/linuxbrew/lib/
 brew install zlib
+rm /usr/local/linuxbrew/lib/libz.so.1
+brew link zlib
+
 brew list | grep -v "glibc\|zlib" | xargs brew reinstall # takes a long time to reinstall everything
 brew link glibc
 ln -s /usr/local/lib64/libstdc++.so.6 /usr/local/linuxbrew/lib/
 brew install gcc --with-glibc -v
 rm /usr/local/linuxbrew/lib/libstdc++.so.6
+brew link gcc
 export HOMEBREW_CC=gcc-4.9
 brew install hello && brew test hello && brew remove hello
 
@@ -132,6 +138,7 @@ brew install curl expat git
 brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline --default-names --with-default-names
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h $prefix/include/
 brew install ruby
+brew install python
 ```
 
 Now we can remove the old Chromebrew stuff.
