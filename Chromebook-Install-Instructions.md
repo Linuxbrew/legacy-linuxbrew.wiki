@@ -149,6 +149,12 @@ ls | grep -v "linuxbrew" | xargs rm -rf
 brew install hello && brew test hello && brew remove hello
 ```
 
+If you want you can symlink everything into `/usr/local`, because if you actually move it all the `rpath`s are wrong.
+
+```bash
+ln -s .. /usr/local/linuxbrew/*
+```
+
 ### Notes
 - `binutils` and `gcc` need a [pull request](https://github.com/Homebrew/linuxbrew/pull/200)
 - **zlib**: needs `texinfo` installed first
