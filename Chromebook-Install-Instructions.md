@@ -148,3 +148,9 @@ cd /usr/local/
 ls | grep -v "linuxbrew" | xargs rm -rf
 brew install hello && brew test hello && brew remove hello
 ```
+
+### Notes
+- `binutils` and `gcc` need a pull request
+- **zlib**: needs `texinfo` installed first
+- **python**: is awaiting a pull request to work with `cmake`
+- **autoconf**: also needs a pull request
