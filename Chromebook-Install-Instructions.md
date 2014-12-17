@@ -122,16 +122,29 @@ ln -s /lib64/libz.so.1 /usr/local/linuxbrew/lib/
 brew install zlib
 rm /usr/local/linuxbrew/lib/libz.so.1
 brew link zlib
+```
 
+Now we have all the prerequisites for `gcc`, but first we need to reinstall _everything_ so that it will link with the `glibc` we just installed.
+
+```bash
 brew list | grep -v "glibc\|zlib" | xargs brew reinstall # takes a long time to reinstall everything
 brew link glibc
+```
+
+Now we're ready to install `gcc`.
+
+```bash
 ln -s /usr/local/lib64/libstdc++.so.6 /usr/local/linuxbrew/lib/
 brew install gcc --with-glibc -v
 rm /usr/local/linuxbrew/lib/libstdc++.so.6
 brew link gcc
 export HOMEBREW_CC=gcc-4.9
 brew install hello && brew test hello && brew remove hello
+```
 
+Now we're almost done. We just need a few more things that Chromebrew provides, like `perl`, `ruby`, and `git` that are vital to Linuxbrew.
+
+```bash
 brew install perl
 brew install tcl-tk --without-tk
 brew install curl expat git
