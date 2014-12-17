@@ -170,6 +170,6 @@ ln -s .. /usr/local/linuxbrew/*
 
 ### Notes
 - `binutils` and `gcc` need a [pull request](https://github.com/Homebrew/linuxbrew/pull/200)
-- **zlib**: needs `texinfo` installed first
+- **zsh**: needs `texinfo` installed first
 - **python**: is awaiting [a pull request](https://github.com/Homebrew/linuxbrew/pull/203) to work with `cmake`
 - **autoconf**: also needs [a pull request](https://github.com/Homebrew/linuxbrew/pull/202)
