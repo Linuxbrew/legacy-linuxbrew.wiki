@@ -165,7 +165,7 @@ brew install hello && brew test hello && brew remove hello
 If you want you can symlink everything into `/usr/local`, because if you actually move it all the `rpath`s are wrong.
 
 ```bash
-ln -s .. /usr/local/linuxbrew/*
+ln -s linuxbrew/* /usr/local
 ```
 
 ### Notes
