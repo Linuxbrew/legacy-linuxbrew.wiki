@@ -109,7 +109,7 @@ We're doing alright, but to be honest, Linuxbrew and Chromebrew's toolchain aren
 
 ```bash
 brew tap homebrew/dupes
-brew install diffutils binutils
+brew install diffutils binutils # SEE NOTES ON BOTTOM
 brew install m4 gmp
 brew install gpatch flex bison mpc
 brew install mpfr
@@ -151,7 +151,7 @@ brew install curl expat git
 brew install bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline --default-names --with-default-names
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h $prefix/include/
 brew install ruby
-brew install python
+brew install python # SEE NOTES ON BOTTOM
 ```
 
 Now we can remove the old Chromebrew stuff.
