@@ -1,4 +1,4 @@
-Installing Linuxbrew on boot2docker
+Installing Linuxbrew on Tiny Core Linux
 ================================================================================
 
 These instructions install [Linuxbrew][] on a [boot2docker][] [container][Docker] in a [VirtualBox][] image, which runs [Tiny Core Linux][].
