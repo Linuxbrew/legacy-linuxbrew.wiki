@@ -170,4 +170,3 @@ ln -s linuxbrew/* /usr/local
 
 ### Notes
 - `binutils` and `gcc` need a [pull request](https://github.com/Homebrew/linuxbrew/pull/200)
-- **autoconf**: also needs [a pull request](https://github.com/Homebrew/linuxbrew/pull/202)
