@@ -3,11 +3,9 @@ Standalone Installation of Linuxbrew
 
 Install Linuxbrew with a new GCC compiler, binutils and glibc tool chain so that it does not use the compiler or libraries of the host system.
 
-Prebuilt Binary and Dockerfile build
+Dockerfile build
 ===============================================================================
-Dockerfile - https://github.com/doug/linuxbrew-standalone
-
-Binary - https://github.com/doug/linuxbrew-standalone/releases/download/v1.0.0/linuxbrew.tar.bz2
+Dockerfile - https://github.com/sjackman/docker-linuxbrew/tree/master/linuxbrew-standalone
 
 Install Linuxbrew (tl;dr)
 ================================================================================
