@@ -44,9 +44,9 @@ rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
 export HOMEBREW_CC=gcc-4.9
 
-brew install curl expat git
+brew install bzip2 curl expat git
 brew tap homebrew/dupes
-brew install homebrew/dupes/bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
+brew install coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h ~/.linuxbrew/include/
 brew install ruby
 PATH=$HOME/.linuxbrew/bin:$HOME/.linuxbrew/sbin
@@ -171,9 +171,9 @@ Install core libraries and utilities
 ================================================================================
 
 ```sh
-brew install curl expat git
+brew install bzip2 curl expat git
 brew tap homebrew/dupes
-brew install homebrew/dupes/bzip2 coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline ruby
+brew install coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline ruby
 PATH=$prefix/bin:$prefix/sbin
 brew install hello && brew test hello; brew remove hello
 ```
