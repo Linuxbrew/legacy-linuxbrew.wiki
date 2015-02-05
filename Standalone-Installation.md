@@ -48,6 +48,8 @@ brew install bzip2 curl expat git
 brew tap homebrew/dupes
 brew install coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h ~/.linuxbrew/include/
+ln -s libncurses.a ~/.linuxbrew/lib/libcurses.a
+ln -s libncurses.so ~/.linuxbrew/lib/libcurses.so
 brew install ruby
 PATH=$HOME/.linuxbrew/bin:$HOME/.linuxbrew/sbin
 brew install hello && brew test hello; brew remove hello
@@ -183,4 +185,6 @@ Create symlinks
 
 ```sh
 ln -s ncursesw/curses.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h $prefix/include
+ln -s libncurses.a $prefix/lib/libcurses.a
+ln -s libncurses.so $prefix/lib/libcurses.so
 ```
