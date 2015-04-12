@@ -31,7 +31,7 @@ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 brew doctor
 
 mkdir ~/.linuxbrew/lib
-ln -s lib ~/.linuxbrew/lib64
+ln -s ~/.linuxbrew/lib ~/.linuxbrew/lib64
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
 brew install glibc
 brew unlink glibc
