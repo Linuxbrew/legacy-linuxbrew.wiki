@@ -64,6 +64,8 @@ Dependencies
 + **GCC** 4.2 or later
 + **Linux** 2.6.16 or later
 
+RHEL5/Centos5: Notice that Ruby 1.8.5 is too old. [You will have to build a new Ruby which fortunately is straightforward](https://www.ruby-lang.org/en/documentation/installation/#building-from-source).
+
 Sanitize the environment
 ================================================================================
 
