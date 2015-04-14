@@ -36,6 +36,11 @@ brew doctor
 mkdir ~/.linuxbrew/lib
 ln -s ~/.linuxbrew/lib ~/.linuxbrew/lib64
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
+
+# before this, you may want to `brew edit linux-headers` to point to your kernel versions headers
+# also, `brew edit glibc` to produce compatibility for your particular kernel, for example:
+# "--enable-version=2.6.18"
+
 brew install glibc
 brew unlink glibc
 brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
