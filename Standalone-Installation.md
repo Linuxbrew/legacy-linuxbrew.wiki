@@ -28,6 +28,9 @@ Paste at a Terminal prompt:
 PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
 unset LD_LIBRARY_PATH PKG_CONFIG_PATH HOMEBREW_CC
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
+
+# hang on here. you will have to press return
+
 brew doctor
 
 mkdir ~/.linuxbrew/lib
