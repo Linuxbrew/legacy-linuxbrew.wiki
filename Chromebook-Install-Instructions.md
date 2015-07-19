@@ -111,7 +111,7 @@ We're doing alright, but to be honest, Linuxbrew and Chromebrew's toolchain aren
 brew tap homebrew/dupes
 brew install diffutils binutils # SEE NOTES ON BOTTOM
 brew install m4 gmp
-brew install gpatch flex bison mpc
+brew install gpatch flex bison libmpc
 brew install mpfr
 
 brew install gawk glibc
