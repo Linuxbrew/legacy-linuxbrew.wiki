@@ -1,0 +1,1 @@
+Vagrant configurations for testing Linuxbrew on CentOS and Ubuntu from OS X can be found at https://github.com/tdsmith/vagrant-linuxbrew.
