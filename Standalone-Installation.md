@@ -22,8 +22,11 @@ Also see the [Dockerfile][] at [sjackman/docker-linuxbrew][].
 Install Linuxbrew (tl;dr)
 ================================================================================
 
-Download the linked [linuxbrew-standalone.sh](https://gist.github.com/ahundt/1478c6771d1247b546c4) and run `sh linuxbrew-standalone.sh`. It is tested and working in 14.04 with a couple of small caveats listed below in the `TODO` comments. 
+Download the linked [linuxbrew-standalone.sh](https://gist.github.com/ahundt/1478c6771d1247b546c4) and run:
 
+    sh linuxbrew-standalone.sh
+
+It is tested and working in 14.04 with a couple of small caveats listed below in the `TODO` comments. 
 
 Alternately, paste at a Terminal prompt:
 
