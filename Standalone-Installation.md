@@ -22,7 +22,9 @@ Also see the [Dockerfile][] at [sjackman/docker-linuxbrew][].
 Install Linuxbrew (tl;dr)
 ================================================================================
 
-Paste at a Terminal prompt:
+First look at the [readme.md](https://github.com/Homebrew/linuxbrew/blob/master/README.md) instructions, some of those steps need to be completed for the initial installation to work before you can disable those dependencies to run in a completely standalone manner.
+
+After that, paste the following at a Terminal prompt:
 
 ```sh
 PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
