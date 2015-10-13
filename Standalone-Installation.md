@@ -50,7 +50,7 @@ Paste the following at a Terminal prompt:
 
 ```sh
 PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
-unset LD_LIBRARY_PATH PKG_CONFIG_PATH HOMEBREW_CC
+unset LD_LIBRARY_PATH PKG_CONFIG_PATH
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 
 # hang on here. you will have to press return
@@ -73,7 +73,6 @@ brew install patchelf
 brew install gcc --with-glibc -v
 rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
-export HOMEBREW_CC=gcc-4.9
 
 brew install bzip2 curl expat git
 brew tap homebrew/dupes
@@ -93,7 +92,7 @@ Sanitize the environment
 
 ```sh
 PATH=/usr/bin:/bin
-unset LD_LIBRARY_PATH PKG_CONFIG_PATH HOMEBREW_CC
+unset LD_LIBRARY_PATH PKG_CONFIG_PATH
 ```
 
 Set other environment variables
@@ -146,8 +145,7 @@ sudo yum install gcc44 gcc44-c++
 ln -s /usr/bin/gcc44 `brew --prefix`/bin/gcc-4.4
 ln -s /usr/bin/g++44 `brew --prefix`/bin/g++-4.4
 ln -s /usr/bin/gfortran44 `brew --prefix`/bin/gfortran-4.4
-export HOMEBREW_CC=gcc-4.4
-brew install hello && brew test hello; brew remove hello
+brew install --cc=gcc-4.4 hello && brew test hello; brew remove hello
 ```
 
 Install the compiler tool chain
@@ -190,7 +188,6 @@ ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 `brew --prefix`/lib/
 brew install gcc --with-glibc -v
 rm -f `brew --prefix`/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
-export HOMEBREW_CC=gcc-4.9
 brew install hello && brew test hello; brew remove hello
 ```
 
@@ -239,7 +236,7 @@ sudo apt-get update -y
 sudo apt-get update --fix-missing -y
 sudo apt-get install build-essential curl g++ git m4 ruby texinfo libbz2-dev libcurl4-openssl-dev libexpat-dev libncurses-dev zlib1g-dev gawk make patch tcl -y
 
-unset LD_LIBRARY_PATH PKG_CONFIG_PATH HOMEBREW_CC
+unset LD_LIBRARY_PATH PKG_CONFIG_PATH
 PATH=$HOME/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
 yes | ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/linuxbrew/go/install)"
 
@@ -274,7 +271,6 @@ brew install gcc --with-glibc --only-dependencies -v
 brew install gcc --with-glibc -v || true
 rm -f $HOME/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc --overwrite
-export HOMEBREW_CC=gcc
 
 brew install bzip2 curl expat
 brew install git --with-brewed-curl --with-brewed-openssl --without-tcl-tk
