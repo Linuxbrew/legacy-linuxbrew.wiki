@@ -19,12 +19,34 @@ Also see the [Dockerfile][] at [sjackman/docker-linuxbrew][].
 [Dockerfile]: https://github.com/sjackman/docker-linuxbrew/tree/master/linuxbrew-standalone/Dockerfile
 [sjackman/docker-linuxbrew]: https://github.com/sjackman/docker-linuxbrew
 
+Dependencies
+================================================================================
+
++ **Ruby** 1.8.6 or newer
++ **GCC** 4.2 or newer
++ **Linux** 2.6.16 or newer
++ **64-bit x86** or **32-bit ARM** platform
+
+Paste at a Terminal prompt:
+
+### Debian or Ubuntu
+
+```sh
+sudo apt-get install -y curl g++ gawk m4 make patch ruby tcl
+```
+
+### Fedora, CentOS or Red Hat
+
+```sh
+sudo yum groupinstall 'Development Tools' && sudo yum install curl irb m4 ruby
+```
+
+RHEL5/Centos5: Notice that Ruby 1.8.5 is too old. You will have [to build a new Ruby](https://www.ruby-lang.org/en/documentation/installation/#building-from-source), which fortunately is straightforward.
+
 Install Linuxbrew (tl;dr)
 ================================================================================
 
-First look at the [readme.md](https://github.com/Homebrew/linuxbrew/blob/master/README.md) instructions, some of those steps need to be completed for the initial installation to work before you can disable those dependencies to run in a completely standalone manner.
-
-After that, paste the following at a Terminal prompt:
+Paste the following at a Terminal prompt:
 
 ```sh
 PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
@@ -65,15 +87,6 @@ brew install hello && brew test hello; brew remove hello
 ```
 
 If something goes wrong, see below for detailed instructions that will help with troubleshooting.
-
-Dependencies
-================================================================================
-
-+ **Ruby** 1.8.6 or later
-+ **GCC** 4.2 or later
-+ **Linux** 2.6.16 or later
-
-RHEL5/Centos5: Notice that Ruby 1.8.5 is too old. [You will have to build a new Ruby which fortunately is straightforward](https://www.ruby-lang.org/en/documentation/installation/#building-from-source).
 
 Sanitize the environment
 ================================================================================
