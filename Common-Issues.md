@@ -1,4 +1,6 @@
-Cyclic dependency for gcc. Error looks like this:
+**Cyclic dependency for gcc**
+
+Error looks like this
 
 gcc asks for zlib, and zlib asks for gcc !
 
@@ -19,3 +21,6 @@ brew install opam --cc=gcc
 
 If this does not solve the issue, refer here:
 https://github.com/Homebrew/linuxbrew/issues/609
+
+
+***
