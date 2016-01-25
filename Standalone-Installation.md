@@ -56,29 +56,23 @@ yes | ruby -e "$(curl -fsSL https://raw.github.com/Linuxbrew/linuxbrew/go/instal
 brew doctor
 
 mkdir ~/.linuxbrew/lib
-ln -s ~/.linuxbrew/lib ~/.linuxbrew/lib64
+ln -s lib ~/.linuxbrew/lib64
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
 
 # before this, you may want to `brew edit glibc` to produce compatibility for your particular kernel, for example:
 # "--enable-version=2.6.18"
 
-brew install glibc
-brew unlink glibc
-brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
-brew reinstall binutils
-brew link glibc
-brew install patchelf
+brew install zlib glibc patchelf
+brew patchelf binutils
+
 brew install gcc --with-glibc -v
 rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
 
-brew install bzip2 curl expat git
+brew install git
 brew tap homebrew/dupes
-brew install coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline
-ln -s ncursesw/curses.h ncursesw/form.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h ~/.linuxbrew/include/
-ln -s libncurses.a ~/.linuxbrew/lib/libcurses.a
-ln -s libncurses.so ~/.linuxbrew/lib/libcurses.so
-brew install ruby
+brew install coreutils findutils gawk gnu-sed gnu-which grep make ruby
+
 PATH=$HOME/.linuxbrew/bin:$HOME/.linuxbrew/sbin
 brew install hello && brew test hello; brew remove hello
 ```
@@ -149,39 +143,21 @@ brew install --cc=gcc-4.4 hello && brew test hello; brew remove hello
 Install the compiler tool chain
 ================================================================================
 
-Install glibc
+Install binutils and glibc
 --------------------------------------------------
 
 ```sh
-brew install glibc
-brew remove binutils
-brew unlink glibc
+brew install zlib glibc patchelf
+brew patchelf binutils
 brew test glibc
 brew install hello && brew test hello; brew remove hello
 ln -s lib `brew --prefix`/lib64
-```
-
-Install zlib
---------------------------------------------------
-
-```sh
-brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
-```
-
-Install binutils
---------------------------------------------------
-
-```sh
-brew install binutils
-brew install hello && brew test hello; brew remove hello
 ```
 
 Install gcc
 --------------------------------------------------
 
 ```sh
-brew link glibc
-brew install patchelf
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 `brew --prefix`/lib/
 brew install gcc --with-glibc -v
 rm -f `brew --prefix`/lib/{libstdc++.so.6,libgcc_s.so.1}
@@ -193,22 +169,12 @@ Install core libraries and utilities
 ================================================================================
 
 ```sh
-brew install bzip2 curl expat git
+brew install git
 brew tap homebrew/dupes
-brew install coreutils findutils gawk gnu-sed gnu-which grep libpng libxml2 libxslt make ncurses readline ruby
+brew install coreutils findutils gawk gnu-sed gnu-which grep make ruby
 PATH=`brew --prefix`/bin:`brew --prefix`/sbin
 brew install hello && brew test hello; brew remove hello
 ```
-
-Create symlinks
-================================================================================
-
-```sh
-ln -s ncursesw/curses.h ncursesw/form.h ncursesw/ncurses.h ncursesw/term.h ncursesw/termcap.h `brew --prefix`/include
-ln -s libncurses.a `brew --prefix`/lib/libcurses.a
-ln -s libncurses.so `brew --prefix`/lib/libcurses.so
-```
-
 
 Ubuntu 14.04 specific tl;dr setup script
 ================================================================================
