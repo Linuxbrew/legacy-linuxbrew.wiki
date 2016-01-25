@@ -62,7 +62,7 @@ ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
 # before this, you may want to `brew edit glibc` to produce compatibility for your particular kernel, for example:
 # "--enable-version=2.6.18"
 
-brew install zlib glibc patchelf
+brew install glibc patchelf
 brew patchelf binutils
 
 brew install gcc --with-glibc -v
@@ -147,7 +147,7 @@ Install binutils and glibc
 --------------------------------------------------
 
 ```sh
-brew install zlib glibc patchelf
+brew install glibc patchelf
 brew patchelf binutils
 brew test glibc
 brew install hello && brew test hello; brew remove hello
@@ -230,7 +230,6 @@ export LD_LIBRARY_PATH
 #brew unlink gawk
 brew install glibc
 brew unlink glibc
-brew install https://raw.githubusercontent.com/Homebrew/homebrew-dupes/master/zlib.rb
 brew install binutils
 brew link glibc
 brew install patchelf
