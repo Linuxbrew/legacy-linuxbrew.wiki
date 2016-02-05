@@ -59,12 +59,6 @@ mkdir ~/.linuxbrew/lib
 ln -s lib ~/.linuxbrew/lib64
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
 
-# before this, you may want to `brew edit glibc` to produce compatibility for your particular kernel, for example:
-# "--enable-version=2.6.18"
-
-brew install glibc patchelf
-brew patchelf binutils
-
 brew install gcc --with-glibc -v
 rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
 brew link gcc
@@ -147,11 +141,25 @@ Install binutils and glibc
 --------------------------------------------------
 
 ```sh
-brew install glibc patchelf
-brew patchelf binutils
-brew test glibc
+brew install glibc
+brew test glibc binutils
 brew install hello && brew test hello; brew remove hello
 ln -s lib `brew --prefix`/lib64
+```
+
+Fix up binutils
+--------------------------------------------------
+
+On a system with an older version of `glibc`, you may get the error:
+```
+error while loading shared libraries: ~/.linuxbrew/lib/libc.so.6: ELF file OS ABI invalid
+```
+
+To fix this error, run
+```
+brew install patchelf
+brew patchelf binutils
+brew test binutils
 ```
 
 Install gcc
