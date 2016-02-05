@@ -151,13 +151,14 @@ Fix up binutils
 --------------------------------------------------
 
 On a system with an older version of `glibc`, you may get the error:
+
 ```
 error while loading shared libraries: ~/.linuxbrew/lib/libc.so.6: ELF file OS ABI invalid
 ```
 
 To fix this error, run
-```
-brew install patchelf
+
+```sh
 brew patchelf binutils
 brew test binutils
 ```
