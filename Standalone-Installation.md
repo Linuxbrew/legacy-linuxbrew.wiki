@@ -138,6 +138,22 @@ brew test glibc binutils
 brew install hello && brew test hello; brew remove hello
 ```
 
+Fix up patchelf
+--------------------------------------------------
+
+On a system with an older version of `gcc`, you may get the error:
+
+```
+patchelf: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+```
+
+To fix this error, run
+
+```sh
+brew reinstall patchelf
+brew test patchelf
+```
+
 Fix up binutils
 --------------------------------------------------
 
