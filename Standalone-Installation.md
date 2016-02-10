@@ -56,7 +56,6 @@ yes | ruby -e "$(curl -fsSL https://raw.github.com/Linuxbrew/linuxbrew/go/instal
 brew doctor
 
 mkdir ~/.linuxbrew/lib
-ln -s lib ~/.linuxbrew/lib64
 ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
 
 brew install gcc --with-glibc -v
@@ -144,7 +143,6 @@ Install binutils and glibc
 brew install glibc
 brew test glibc binutils
 brew install hello && brew test hello; brew remove hello
-ln -s lib `brew --prefix`/lib64
 ```
 
 Fix up binutils
@@ -222,8 +220,6 @@ if [! -d "$HOME/.linuxbrew" ]; then
   brew doctor || true
 
   mkdir $HOME/.linuxbrew/lib
-  ln -s lib $HOME/.linuxbrew/lib64
-  ln -s $HOME/.linuxbrew/lib $HOME/.linuxbrew/lib64
   ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 $HOME/.linuxbrew/lib/
 fi
 PATH=$HOME/.linuxbrew/lib:$PATH
