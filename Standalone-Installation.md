@@ -52,16 +52,9 @@ Paste the following at a Terminal prompt:
 PATH=~/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
 unset LD_LIBRARY_PATH PKG_CONFIG_PATH
 yes | ruby -e "$(curl -fsSL https://raw.github.com/Linuxbrew/linuxbrew/go/install)"
-
 brew doctor
 
-mkdir ~/.linuxbrew/lib
-ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 ~/.linuxbrew/lib/
-
-brew install gcc --with-glibc -v
-rm -f ~/.linuxbrew/lib/{libstdc++.so.6,libgcc_s.so.1}
-brew link gcc
-
+brew install gcc --with-glibc
 brew install git
 brew tap homebrew/dupes
 brew install coreutils findutils gawk gnu-sed gnu-which grep make ruby
@@ -165,10 +158,7 @@ Install gcc
 --------------------------------------------------
 
 ```sh
-ln -s /usr/lib64/libstdc++.so.6 /lib64/libgcc_s.so.1 `brew --prefix`/lib/
 brew install gcc --with-glibc -v
-rm -f `brew --prefix`/lib/{libstdc++.so.6,libgcc_s.so.1}
-brew link gcc
 brew install hello && brew test hello; brew remove hello
 ```
 
