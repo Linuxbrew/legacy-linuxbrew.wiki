@@ -55,8 +55,8 @@ yes | ruby -e "$(curl -fsSL https://raw.github.com/Linuxbrew/linuxbrew/go/instal
 brew doctor
 
 brew install gcc --with-glibc
-brew install git
 brew tap homebrew/dupes
+brew install git
 brew install coreutils findutils gawk gnu-sed gnu-which grep make ruby
 
 PATH=$HOME/.linuxbrew/bin:$HOME/.linuxbrew/sbin
