@@ -19,13 +19,13 @@ There are a couple of obstacles to installing Linuxbrew, or even anything at all
 
 The other main issue is that Chrome OS currently does not ship with a compiler, which makes building anything from source impossible. Luckily, the folks over at [Chromebrew](https://skycocker.github.io/chromebrew), which is a package manager exclusively for Chromebooks, cross-compiled the whole gcc toolchain, as well as some other stuff like `ruby` and `git`. We're going to use that to bootstrap our Linuxbrew installation, and then install new versions of everything using Linuxbrew so we can delete Chromebrew completely by the end.
 
-Enough talk, let's do. Install Chrombrew with
+Enough talk, let's do. Install Chromebrew with
 ```bash
 wget -q -O - https://raw.github.com/skycocker/chromebrew/master/install.sh | bash
 sudo chown -R chronos:chronos /usr/local
 ```
 This may take a while depending on your internet speed.
-When it's done, restart your Chromebook (it only takes 10 seconds!). I'm not sure why this is necessary, but whenever there's a weird problem it's usually because I forgot to restart after I installed Chrombrew.
+When it's done, restart your Chromebook (it only takes 10 seconds!). I'm not sure why this is necessary, but whenever there's a weird problem it's usually because I forgot to restart after I installed Chromebrew.
 
 Linuxbrew Setup
 ================
