@@ -6,6 +6,8 @@ Deprecated
 
 These instructions are deprecated, since installing GCC, glibc, and binutils "just works".
 
+==========
+
 Install Linuxbrew with a new GCC compiler, binutils and glibc tool chain so that it does not use the compiler or libraries of the host system.
 
 Docker
